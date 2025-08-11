@@ -1,10 +1,8 @@
-# Command overview
-
 This page is an overview of all commands that can be currently executed using the command line interface of the application.
 
-## General commands
+# General commands
 
-### exit
+## exit
 
 Usage:
 
@@ -14,7 +12,7 @@ Usage:
 
 Ends program execution.
 
-### help
+## help
 
 Usage:
 
@@ -24,7 +22,7 @@ Usage:
 
 Prints a list of available commands
 
-### sql-update
+## sql-update
 
 Usage:
 
@@ -34,9 +32,9 @@ Usage:
 
 Executes an update (e. g. UPDATE, DELETE,...) statement on the underlying SQLite database
 
-## Admin commands
+# Admin commands
 
-### add-admin
+## add-admin
 
 Usage:
 
@@ -46,7 +44,7 @@ Usage:
 
 Adds a new admin login to the web interface.
 
-### remove-admin
+## remove-admin
 
 Usage:
 
@@ -56,9 +54,9 @@ Usage:
 
 Removes the given admin from the database
 
-## Task Level commands
+# Task Level commands
 
-### get-level-ratio
+## get-level-ratio
 
 Usage:
 
@@ -74,9 +72,9 @@ Prints the ratio in percent belonging to the given level:
 | 2     | 30.0% |
 | 3     | 25.0% |
 
-## Room commands
+# Room commands
 
-### list-rooms
+## list-rooms
 
 Usage:
 
@@ -86,7 +84,7 @@ Usage:
 
 Prints a list of rooms in the database
 
-### get-room-level
+## get-room-level
 
 Usage:
 
@@ -97,7 +95,7 @@ Usage:
 Prints the minimum graduation level needed for the given room
 
 
-### set-room-level
+## set-room-level
 
 Usage:
 
@@ -107,7 +105,7 @@ Usage:
 
 Sets the minimum graduation level needed for the given room to `(level)`
 
-### add-room
+## add-room
 
 Usage:
 
@@ -117,7 +115,7 @@ Usage:
 
 Adds the given room to the database
 
-### remove-room
+## remove-room
 
 Usage:
 
@@ -127,9 +125,9 @@ Usage:
 
 Removes the given room from the database
 
-## Class commands
+# Class commands
 
-### list-classes
+## list-classes
 
 Usage:
 
@@ -139,7 +137,7 @@ Usage:
 
 Prints a list of classes in the database
 
-### add-subject-to-class
+## add-subject-to-class
 
 Usage:
 
@@ -149,7 +147,7 @@ Usage:
 
 Adds the given subject to the given class
 
-### set-class-label
+## set-class-label
 
 Usage:
 
@@ -159,7 +157,7 @@ Usage:
 
 Renames the given class
 
-### set-class-grade
+## set-class-grade
 
 Usage:
 
@@ -169,7 +167,7 @@ Usage:
 
 Sets the grade of the class to `grade`
 
-### add-class
+## add-class
 
 Usage:
 
@@ -184,7 +182,7 @@ Example:
 
 - `"05A"` -> `"5a"`
 
-### remove-class
+## remove-class
 
 Usage:
 
@@ -194,9 +192,9 @@ Usage:
 
 Removes the given class from the database
 
-## School year commands
+# School year commands
 
-### list-school-years
+## list-school-years
 
 Usage:
 
@@ -206,7 +204,7 @@ Usage:
 
 Lists all school years in the database
 
-### get-current-school-year
+## get-current-school-year
 
 Usage:
 
@@ -221,7 +219,7 @@ Example:
 
 - `"2025/2026" > "2024/2025`
 
-### get-current-week
+## get-current-week
 
 Usage:
 
@@ -230,7 +228,7 @@ Usage:
 ```
 
 Prints the current week count of the active school year.
-### set-current-week
+## set-current-week
 
 Usage:
 
@@ -240,7 +238,7 @@ Usage:
 
 Sets the current week count of the active school year to `week count`
 
-### inc-week
+## inc-week
 
 Usage:
 
@@ -250,7 +248,7 @@ Usage:
 
 Increases the current week count of the active school year by one.
 
-### add-school-year
+## add-school-year
 
 Usage:
 
@@ -260,7 +258,7 @@ Usage:
 
 Adds a new school year with the given label and week count to the database. (If it already exists, the week count is updated)
 
-### remove-school-year
+## remove-school-year
 
 Usage:
 
@@ -270,9 +268,9 @@ Usage:
 
 Removes the given school year from the database
 
-## User commands
+# User commands
 
-### regenerate-user-password
+## regenerate-user-password
 
 Usage:
 
@@ -282,7 +280,7 @@ Usage:
 
 Generates a new password for `user`, changes the password of `user` to the generated password, and prints it afterwards.
 
-### generate-password
+## generate-password
 
 Usage:
 
@@ -292,7 +290,7 @@ Usage:
 
 Generates a random seed using system time and `seed` (`seed` can be any string, or an integer inside of `long` bounds), and generates a new password from the generated seed.
 
-### change-user-password
+## change-user-password
 
 Usage:
 
@@ -302,9 +300,9 @@ Usage:
 
 Changes `user`'s password to `new password`.
 
-## Subject commands
+# Subject commands
 
-### list-subjects
+## list-subjects
 
 Usage:
 
@@ -315,7 +313,7 @@ Usage:
 Lists all subjects in the database.
 
 
-### add-subject
+## add-subject
 
 Usage:
 
@@ -326,7 +324,7 @@ Usage:
 Adds the given subject to the database.
 
 
-### rename-subject
+## rename-subject
 
 Usage:
 
@@ -336,7 +334,7 @@ Usage:
 
 Renames `subject` to `new name`.
 
-### remove-subject
+## remove-subject
 
 Usage:
 
